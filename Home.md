@@ -56,4 +56,7 @@ tes patterns de défaite
 🔍 Détection automatique d’archétype de deck
 
 
+# Conclusion + MVP
+
+Pour le moment, le MVP serait d'abord d'offrir un outil pour analyser et donner des éléments (stats, ratio...) pour aider le joueur à la décision
 
