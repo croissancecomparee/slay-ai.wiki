@@ -1,0 +1,1 @@
+Monter en ascension élevée sur Slay the Spire 2 (ou même le premier) demande surtout de la discipline stratégique, plus que des “bonnes runs”. Je vais être direct : la plupart des joueurs stagnent parce qu’ils jouent “au feeling” au lieu d’optimiser leurs décisions sur le long terme.
